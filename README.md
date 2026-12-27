@@ -34,12 +34,12 @@
 
 | Project | What it does | Stack |
 |---|---|---|
-| [**NexChat**](https://github.com/tanisha-gu/-NexChat) | Real-time chat app: JWT auth, WebSocket messaging, typing indicators, replies, cursor pagination, 14 async tests | FastAPI · WebSockets · JWT · pytest |
-| [**Data Pipeline**](https://github.com/tanisha-gu/data-pipeline) | Modular ETL: CSV ingest → clean → load to MySQL → auto-generated charts | Python · Pandas · MySQL · Matplotlib |
-| [**AskMe – Chat with PDFs**](https://github.com/tanisha-gu/Upload-PDF-Ask-Questions) | Upload a PDF and ask questions in plain English (RAG) | Flask · LangChain · FAISS · Ollama |
-| [**Sales Revenue Forecasting**](https://github.com/tanisha-gu/sales-forecast-ml) | End-to-end ML forecasting, **R² = 0.996** | Pandas · Scikit-learn · Gradient Boosting |
-| [**Retail Inventory Agents**](https://github.com/tanisha-gu/retail-inventory-agents) | Multi-agent AI simulation for demand forecasting and restocking (Hack the Future) | Python · AI agents |
-| [**FloatChat**](https://github.com/tanisha-gu/FloatChat---AI-Powered-Conversational-Interface-for-ARGO-Ocean-Data-Discovery-and-Visualization) | Conversational AI to query and visualise ARGO ocean data | Python · LLM · Data viz |
+| [**NexChat**](https://github.com/tanishagupta-g/-NexChat) | Real-time chat app: JWT auth, WebSocket messaging, typing indicators, replies, cursor pagination, 14 async tests | FastAPI · WebSockets · JWT · pytest |
+| [**Data Pipeline**](https://github.com/tanishagupta-g/data-pipeline) | Modular ETL: CSV ingest → clean → load to MySQL → auto-generated charts | Python · Pandas · MySQL · Matplotlib |
+| [**AskMe – Chat with PDFs**](https://github.com/tanishagupta-g/Upload-PDF-Ask-Questions) | Upload a PDF and ask questions in plain English (RAG) | Flask · LangChain · FAISS · Ollama |
+| [**Sales Revenue Forecasting**](https://github.com/tanishagupta-g/sales-forecast-ml) | End-to-end ML forecasting, **R² = 0.996** | Pandas · Scikit-learn · Gradient Boosting |
+| [**Retail Inventory Agents**](https://github.com/tanishagupta-g/retail-inventory-agents) | Multi-agent AI simulation for demand forecasting and restocking (Hack the Future) | Python · AI agents |
+| [**FloatChat**](https://github.com/tanishagupta-g/FloatChat---AI-Powered-Conversational-Interface-for-ARGO-Ocean-Data-Discovery-and-Visualization) | Conversational AI to query and visualise ARGO ocean data | Python · LLM · Data viz |
 | **Dawai Bolo** | Voice-first, multilingual medicine companion for elders — team lead, India Runs on Voice Grand Finale (Scaler × Wispr Flow) | Voice AI |
 
 ##  Tech Stack
