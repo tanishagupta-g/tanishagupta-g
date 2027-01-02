@@ -25,10 +25,10 @@ I'm **Tanisha Gupta**, a Software Engineer at **Movate** in **Noida, India**. I 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/tanishagupta-g/-NexChat">NexChat: real-time chat app</a></h3>
+<h3><a href="https://github.com/tanishagupta-g/nexchat">NexChat: real-time chat app</a></h3>
 <p>JWT login, WebSocket messaging, typing indicators, replies and 14 async tests.</p>
 <p><code>FastAPI</code> <code>WebSockets</code> <code>pytest</code></p>
-<p><a href="https://claude.ai/artifact/1PavPWTYd5uM1H63yeSY9C"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-Open-2ea44f?style=for-the-badge" alt="Live demo"></a> <a href="https://github.com/tanishagupta-g/-NexChat"><img src="https://img.shields.io/badge/Code-GitHub-24292f?style=for-the-badge&logo=github" alt="Code on GitHub"></a></p>
+<p><a href="https://claude.ai/artifact/1PavPWTYd5uM1H63yeSY9C"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-Open-2ea44f?style=for-the-badge" alt="Live demo"></a> <a href="https://github.com/tanishagupta-g/nexchat"><img src="https://img.shields.io/badge/Code-GitHub-24292f?style=for-the-badge&logo=github" alt="Code on GitHub"></a></p>
 </td>
 <td width="50%" valign="top">
 <h3><a href="https://github.com/tanishagupta-g/Upload-PDF-Ask-Questions">AskMe: chat with your PDFs</a></h3>
@@ -39,16 +39,16 @@ I'm **Tanisha Gupta**, a Software Engineer at **Movate** in **Noida, India**. I 
 </tr>
 <tr>
 <td valign="top">
-<h3><a href="https://github.com/tanishagupta-g/data-pipeline">Python data pipeline</a></h3>
-<p>Reads CSV files, cleans the data, loads it into MySQL and creates charts.</p>
-<p><code>Pandas</code> <code>MySQL</code> <code>Matplotlib</code></p>
-<p><a href="https://claude.ai/artifact/PCLYVkxqohMYdyNv3brFrk"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-Open-2ea44f?style=for-the-badge" alt="Live demo"></a> <a href="https://github.com/tanishagupta-g/data-pipeline"><img src="https://img.shields.io/badge/Code-GitHub-24292f?style=for-the-badge&logo=github" alt="Code on GitHub"></a></p>
+<h3><a href="https://github.com/tanishagupta-g/docmind">DocMind: private document chat</a></h3>
+<p>Fully local RAG app: upload PDF or Word files and chat with them using Ollama models. Your data never leaves your machine.</p>
+<p><code>Python</code> <code>RAG</code> <code>Ollama</code></p>
+<p><a href="https://github.com/tanishagupta-g/docmind"><img src="https://img.shields.io/badge/Code-GitHub-24292f?style=for-the-badge&logo=github" alt="Code on GitHub"></a></p>
 </td>
 <td valign="top">
-<h3><a href="https://github.com/tanishagupta-g/sales-forecast-ml">Sales revenue forecasting</a></h3>
-<p>End-to-end machine learning model for retail revenue, with R² = 0.996.</p>
-<p><code>Scikit-learn</code> <code>Pandas</code> <code>Gradient Boosting</code></p>
-<p><a href="https://claude.ai/artifact/XH32SVn9fAJj2Qr78nBJrx"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-Open-2ea44f?style=for-the-badge" alt="Live demo"></a> <a href="https://github.com/tanishagupta-g/sales-forecast-ml"><img src="https://img.shields.io/badge/Code-GitHub-24292f?style=for-the-badge&logo=github" alt="Code on GitHub"></a></p>
+<h3><a href="https://github.com/tanishagupta-g/INCOIS-Ocean-Hazard-Crowdsourcing-Platform">Ocean hazard reporting API</a></h3>
+<p>FastAPI backend for crowdsourced ocean hazard reports, with JWT auth and an NLP pipeline for social media posts.</p>
+<p><code>FastAPI</code> <code>MongoDB</code> <code>Redis</code> <code>JWT</code></p>
+<p><a href="https://github.com/tanishagupta-g/INCOIS-Ocean-Hazard-Crowdsourcing-Platform"><img src="https://img.shields.io/badge/Code-GitHub-24292f?style=for-the-badge&logo=github" alt="Code on GitHub"></a></p>
 </td>
 </tr>
 <tr>
@@ -59,13 +59,15 @@ I'm **Tanisha Gupta**, a Software Engineer at **Movate** in **Noida, India**. I 
 <p><a href="https://claude.ai/artifact/ChBesBUmHHLXph3zYKH7co"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-Open-2ea44f?style=for-the-badge" alt="Live demo"></a> <a href="https://github.com/tanishagupta-g/retail-inventory-agents"><img src="https://img.shields.io/badge/Code-GitHub-24292f?style=for-the-badge&logo=github" alt="Code on GitHub"></a></p>
 </td>
 <td valign="top">
-<h3><a href="https://github.com/tanishagupta-g/FloatChat---AI-Powered-Conversational-Interface-for-ARGO-Ocean-Data-Discovery-and-Visualization">FloatChat: ask ocean data</a></h3>
+<h3><a href="https://github.com/tanishagupta-g/floatchat">FloatChat: ask ocean data</a></h3>
 <p>Explore and visualise ARGO ocean float data by asking questions.</p>
 <p><code>Python</code> <code>LLM</code> <code>Data viz</code></p>
-<p><a href="https://claude.ai/artifact/3pEH2HwWd8Pb73i2ftzVAZ"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-Open-2ea44f?style=for-the-badge" alt="Live demo"></a> <a href="https://github.com/tanishagupta-g/FloatChat---AI-Powered-Conversational-Interface-for-ARGO-Ocean-Data-Discovery-and-Visualization"><img src="https://img.shields.io/badge/Code-GitHub-24292f?style=for-the-badge&logo=github" alt="Code on GitHub"></a></p>
+<p><a href="https://claude.ai/artifact/3pEH2HwWd8Pb73i2ftzVAZ"><img src="https://img.shields.io/badge/%E2%96%B6%20Live%20demo-Open-2ea44f?style=for-the-badge" alt="Live demo"></a> <a href="https://github.com/tanishagupta-g/floatchat"><img src="https://img.shields.io/badge/Code-GitHub-24292f?style=for-the-badge&logo=github" alt="Code on GitHub"></a></p>
 </td>
 </tr>
 </table>
+
+**More projects:** [Python data pipeline](https://github.com/tanishagupta-g/data-pipeline) (CSV to MySQL ETL with Pandas, [live demo](https://claude.ai/artifact/PCLYVkxqohMYdyNv3brFrk)) · [Sales revenue forecasting](https://github.com/tanishagupta-g/sales-forecast-ml) (Gradient Boosting, R² = 0.996, [live demo](https://claude.ai/artifact/XH32SVn9fAJj2Qr78nBJrx))
 
 ## Skills
 
